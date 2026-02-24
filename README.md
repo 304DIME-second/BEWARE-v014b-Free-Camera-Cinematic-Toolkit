@@ -1,21 +1,21 @@
-Free-Camera-Cinematic-Toolkit
+Free-Camera-Cinematic-Toolkit 
 A developer / cinematic mode plugin for Unity games. Built as a BepInEx plugin.
-🇷🇺 Русская версия
-📌 Описание
-Dev Mode добавляет в игру:
-🎥 Свободную камеру (Free Fly Camera)
-🎛 Панель управления (GUI)
-🌤 Управление освещением
-⏸ Пауза сцены
 
-🎬 Базовый cinematic-режим
+🇷🇺 Русская версия
+Dev Mode добавляет в игру:
+Свободную камеру (Free Fly Camera)
+Панель управления (GUI)
+Управление освещением
+Пауза сцены
+
+Базовый cinematic-режим
 Мод предназначен для создания красивых сцен, видео и тестирования механик.
 
-⚙ Требования
+Требования
 Unity игра (Mono, не IL2CPP)
 Установленный BepInEx
 
-📥 Установка
+Установка
 Установите BepInEx в папку игры.
 Скопируйте DevMode.dll в:
 BepInEx/plugins/
@@ -61,12 +61,12 @@ DevMode/
 Расширить dev-панель
 Pull Requests приветствуются.
 
-📌 Планы развития
-🎥 Keyframe Camera System
-🎬 Smooth Cinematic Paths
-🚗 Vehicle Physics Override
-🐌 Slow Motion Controller
-🎞 Replay System
+Планы развития (наверное)
+Keyframe Camera System
+Smooth Cinematic Paths
+Vehicle Physics Override
+Slow Motion Controller
+Replay System
 
 🇷🇺 Дополнение к README
 🧪 Тестирование
@@ -85,26 +85,26 @@ BEWARE v014b ([timecode 2:01 https://www.youtube.com/watch?v=wHHBbuixyx0](https:
 
 📌 Description
 Dev Mode adds:
-🎥 Free fly camera
-🎛 Debug / developer panel
-🌤 Lighting control
-⏸ Scene pause
+Free fly camera
+Debug / developer panel
+Lighting control
+Scene pause
 
-🎬 Basic cinematic mode
+Basic cinematic mode
 Designed for content creators, modders and technical testing.
 
-⚙ Requirements
+Requirements
 Unity Mono game (not IL2CPP)
 BepInEx installed
 
-📥 Installation
+Installation
 Install BepInEx into the game directory.
 
 Place DevMode.dll inside:
 BepInEx/plugins/
 Launch the game.
 
-🎮 Controls
+Controls
 Key	Action
 F6	Toggle Dev Mode
 Right Mouse (hold)	Rotate camera
@@ -120,7 +120,7 @@ Pressing F8 disables windshield rain effects.
 To restore windshield effects, you must restart the game.
 This mod is experimental and may interfere with camera or weather systems.
 
-🧠 Technical Details
+Technical Details
 
 Free camera is cloned from the main camera
 Game camera scripts are removed
