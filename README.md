@@ -1,8 +1,7 @@
-# BEWARE-v014b-Free-Camera-Cinematic-Toolkit
+Free-Camera-Cinematic-Toolkit
 A developer / cinematic mode plugin for Unity games. Built as a BepInEx plugin.
 🇷🇺 Русская версия
 📌 Описание
-
 Dev Mode добавляет в игру:
 🎥 Свободную камеру (Free Fly Camera)
 🎛 Панель управления (GUI)
@@ -52,11 +51,9 @@ DevMode/
  ├── README.md
  └── LICENSE
 💻 Открытый исходный код
-
 Проект полностью open-source.
 
 Вы можете:
-
 Улучшить поведение камеры
 Добавить запись keyframes
 Сделать cinematic replay
@@ -65,7 +62,6 @@ DevMode/
 Pull Requests приветствуются.
 
 📌 Планы развития
-
 🎥 Keyframe Camera System
 🎬 Smooth Cinematic Paths
 🚗 Vehicle Physics Override
@@ -81,9 +77,7 @@ BEWARE v014b ([timecode 2:01 https://www.youtube.com/watch?v=wHHBbuixyx0](https:
 Если вы используете мод на другой версии — возможны:
 конфликты с камерой
 некорректная работа эффектов
-
 проблемы с курсором
-
 сбои в переключении Dev Mode
 
 Если вы протестировали мод на другой версии — пожалуйста, создайте issue или pull request.
